@@ -1,0 +1,1 @@
+The game is called the Realm of Aeldoria it's the first part of a big series of games i'll make..copy-paste the file and save it as .html then double click the file and you have a full working treasure hunt game..enjoy!
